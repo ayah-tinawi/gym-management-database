@@ -33,7 +33,7 @@ Developed as part of CMPS 244 – Database Systems at the American University of
 | Foreign Keys | 18 |
 | CHECK Constraints | 24 |
 | Triggers | 9 |
-| Secondary Indexes | 8 |
+| Custom Performance Indexes | 8 |
 | Views | 8 |
 | Synthetic Data Records | 1,776 |
 
