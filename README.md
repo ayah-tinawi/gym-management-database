@@ -4,7 +4,7 @@
 
 A relational database system designed to centralize and manage the operations of a three-branch gym. The system replaces manual record-keeping with a structured MySQL database that supports operational efficiency, data integrity, and business intelligence reporting.
 
-Developed as part of CMPS 244 - Database Systems at the American University of Beirut (AUB), Fall 2026.
+Developed as part of CMPS 244 – Database Systems at the American University of Beirut (AUB), Fall 2026.
 
 ## Technologies Used
 
@@ -35,8 +35,9 @@ Developed as part of CMPS 244 - Database Systems at the American University of B
 | Triggers | 9 |
 | Secondary Indexes | 8 |
 | Views | 8 |
-| Stored Procedures and Functions | 16 |
 | Synthetic Data Records | 1,776 |
+
+The original academic project also included 16 stored procedures and functions. Their separate SQL scripts are currently unavailable and are not included in this repository.
 
 ## Business Intelligence and Analytics
 
@@ -63,20 +64,18 @@ The database supports analytical reporting and operational decision-making throu
 - CHECK constraints and triggers to enforce business rules
 - Indexes to improve query performance
 - SQL views to simplify reporting
-- Stored procedures and transactions to ensure consistent database operations
 
 ## Project Team
 
 - Aya El Tinawi
 - Alexandre Karam
 - Victor Abou Rjeily
-- Marwan Saleh
 
 ## Academic Information
 
 **University:** American University of Beirut (AUB)
 
-**Course:** CMPS 244 - Database Systems
+**Course:** CMPS 244 – Database Systems
 
 **Semester:** Fall 2026
 
